@@ -15,6 +15,13 @@ sentiment-based order-value forecasts and estimated ranges in the dashboard.
 The local launcher also prepares a separate historical commercial demo when its
 source files are present; choose **Use sales research demo** on the login screen.
 
+The [low-data Nigerian ML results](docs/LOW_DATA_ML_RESULTS.md) document the
+trained 5-language Nigerian sentiment model (`NLP_Service/models/nigerian_sentiment_v1/`),
+10%–100% insufficient-data learning curves, Nigerian telecom panel forecasting
+(MTN + Globacom with CBN FX, NBS CPI and GDELT tone), and Jumia multi-product
+pooling (`Nivea` + `itel`), with saved figures under
+`outputs/nigeria_ml_experiments_2026-12-08/figures/`.
+
 ## Repository setup
 
 This parent repository pins the Backend, Frontend and NLP_Service repositories as Git submodules. The scraper, shared documentation and launcher are maintained directly here.
